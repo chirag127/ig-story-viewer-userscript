@@ -1,8 +1,10 @@
+> Maintained in [chirag127/ig-story-viewer-userscript](https://github.com/chirag127/ig-story-viewer-userscript). [Install](https://raw.githubusercontent.com/chirag127/ig-story-viewer-userscript/main/ig-story-viewer.user.js) · [Catalog](https://chirag127.github.io/userscripts/)
+
 # Instagram: Story Viewer
 
 Watch **any public profile's story without following it**. A single-file userscript that resolves the account through Instagram's own web API, pulls the active reel, and plays it in a tray with keyboard navigation and one-click downloads.
 
-> Part of the [userscripts collection](https://github.com/chirag127?tab=repositories&q=userscript). One repo, one script.
+> Part of the [userscripts collection](https://github.com/chirag127?tab=repositories&q=userscript). Maintained in the central userscripts repository.
 
 ## ✨ What it does
 
@@ -18,7 +20,7 @@ Watch **any public profile's story without following it**. A single-file userscr
 
 Read the [userscript install guide](https://github.com/chirag127/userscript-install-guide) once, then:
 
-**[Install ig-story-viewer-userscript.user.js](https://github.com/chirag127/ig-story-viewer-userscript/raw/main/ig-story-viewer-userscript.user.js)**
+**[Install ig-story-viewer.user.js](https://raw.githubusercontent.com/chirag127/ig-story-viewer-userscript/main/ig-story-viewer.user.js)**
 
 You must be signed in to Instagram in the same browser — the story endpoints are session-bound even for public accounts.
 
@@ -43,22 +45,8 @@ Read-only against stories. The optional **mark seen** ping writes a view to your
 
 ## 🧠 Docs
 
-Endpoint notes, rules and test steps: [AGENTS.md](AGENTS.md). Knowledge bundle: [okf/index.md](../../../../../docs/okf/index.md).
+See the [migration documentation](../../docs/migration.md) for source provenance, installation migration, and verification commands.
 
 ## 📄 License
 
 [MIT](LICENSE) © 2026 chirag127
-
-<!-- docs-single-source -->
-## 📚 Documentation
-
-Documentation for this repository lives in the umbrella workspace, in exactly **one** place:
-
-| What | Where |
-|------|-------|
-| This script's note | [`docs/okf/scripts/ig-story-viewer-userscript.md`](../../../../../docs/okf/scripts/ig-story-viewer-userscript.md) |
-| All notes, catalogued | [`docs/okf/index.md`](../../../../../docs/okf/index.md) |
-| Shared knowledge | [`docs/okf/concepts/`](../../../../../docs/okf/concepts/) |
-
-It is **not** copied into this repository. Nothing in this workspace is duplicated: one
-document, one file. Verify with `node c:\ws\scripts\check-okf.mjs`.

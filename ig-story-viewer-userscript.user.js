@@ -8,9 +8,9 @@
 // @match        https://www.instagram.com/*
 // @icon         https://www.instagram.com/favicon.ico
 // @homepageURL  https://github.com/chirag127/ig-story-viewer-userscript
-// @supportURL   https://github.com/chirag127/ig-story-viewer-userscript/issues
-// @downloadURL  https://github.com/chirag127/ig-story-viewer-userscript/raw/main/ig-story-viewer-userscript.user.js
-// @updateURL    https://github.com/chirag127/ig-story-viewer-userscript/raw/main/ig-story-viewer-userscript.user.js
+// @supportURL  https://github.com/chirag127/ig-story-viewer-userscript/issues
+// @downloadURL  https://raw.githubusercontent.com/chirag127/ig-story-viewer-userscript/main/ig-story-viewer.user.js
+// @updateURL  https://raw.githubusercontent.com/chirag127/ig-story-viewer-userscript/main/ig-story-viewer.user.js
 // @grant        none
 // @noframes
 // @run-at       document-idle
