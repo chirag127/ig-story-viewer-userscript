@@ -31,6 +31,27 @@ You must be signed in to Instagram in the same browser — the story endpoints a
 3. Press **Play**, or click a tray thumbnail.
 4. Navigate with the arrow keys; `D` saves the current item; **Download all** walks the reel.
 
+## Configuration
+
+There is no settings page and nothing is stored (`@grant none`). The only option is the **mark seen** checkbox in the panel. It is off by default and resets on page reload.
+
+## Test
+
+```bash
+node --check ig-story-viewer.user.js
+```
+
+This checks syntax only. Live behavior needs a signed-in Instagram session (see `AGENTS.md`).
+
+## Project layout
+
+| File | Purpose |
+|------|---------|
+| `ig-story-viewer.user.js` | The userscript. Edit this one. |
+| `ig-story-viewer-userscript.user.js` | Byte-identical copy of the script. [GUESS] kept for the repo-named install path. |
+| `AGENTS.md` | Agent rules and endpoint notes. |
+| `okf/` | OKF knowledge bundle. |
+
 ## ⚠️ Limits
 
 - **Public accounts only.** Private accounts need an approved follow, and Instagram may still return an empty reel.
