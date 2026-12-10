@@ -13,4 +13,4 @@ generated: {by: claude-code, at: 2026-12-07}
 - Blob download first, `window.open` fallback, since CDN CORS is not assured.
 - Mark seen is opt-in, so viewing stays invisible by default.
 - Keys never fire while typing (`isTyping()`).
-- Two identical script files exist. [GUESS] One matches the repo name for install links.
+- One script file only: `ig-story-viewer.user.js`. It is the `@downloadURL` and `@updateURL` target and the catalog install link. The byte-identical copy `ig-story-viewer-userscript.user.js` was removed on 2026-12-10.

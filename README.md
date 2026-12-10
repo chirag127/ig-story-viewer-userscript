@@ -4,7 +4,7 @@
 
 Watch **any public profile's story without following it**. A single-file userscript that resolves the account through Instagram's own web API, pulls the active reel, and plays it in a tray with keyboard navigation and one-click downloads.
 
-> Part of the [userscripts collection](https://github.com/chirag127?tab=repositories&q=userscript). Maintained in the central userscripts repository.
+> Part of the [userscripts collection](https://github.com/chirag127/userscripts). This repository is the source; the collection lists it in its catalog.
 
 ## ✨ What it does
 
@@ -48,7 +48,6 @@ This checks syntax only. Live behavior needs a signed-in Instagram session (see 
 | File | Purpose |
 |------|---------|
 | `ig-story-viewer.user.js` | The userscript. Edit this one. |
-| `ig-story-viewer-userscript.user.js` | Byte-identical copy of the script. [GUESS] kept for the repo-named install path. |
 | `AGENTS.md` | Agent rules and endpoint notes. |
 | `okf/` | OKF knowledge bundle. |
 
@@ -66,7 +65,7 @@ Read-only against stories. The optional **mark seen** ping writes a view to your
 
 ## 🧠 Docs
 
-See the [migration documentation](../../docs/migration.md) for source provenance, installation migration, and verification commands.
+See the [migration documentation](https://github.com/chirag127/userscripts/blob/main/docs/migration.md) for source provenance, installation migration, and verification commands.
 
 ## 📄 License
 
