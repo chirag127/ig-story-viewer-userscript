@@ -1,10 +1,10 @@
-# AGENTS.md — ig-story-viewer
+# ig-story-viewer
 
 Guidance for AI coding agents (and humans) working on this repository.
 
 ## 🎯 What this repo is
 
-One userscript, `ig-story-viewer-userscript.user.js`, at the repo root. It opens a public profile's active story without a follow.
+One userscript, `ig-story-viewer.user.js`, at the repo root. It opens a public profile's active story without a follow.
 
 ## 🔌 Endpoint notes (API-first)
 
@@ -37,8 +37,9 @@ Headers on every call:
 
 ## 🧪 Test with sctl
 
+Install the reviewed artifact through the normal approval flow when separately authorized.
+
 ```bash
-sctl install ./ig-story-viewer-userscript.user.js
 sctl page goto "https://www.instagram.com/stories/instagram/"
 sctl page eval "document.querySelector('#igsv-panel') !== null"
 sctl page eval "document.querySelectorAll('.igsv-thumb').length"   # tray count
@@ -53,9 +54,8 @@ Use a known-active public story. `document.querySelector('#igsv-overlay').classL
 
 | File | Purpose |
 |------|---------|
-| `ig-story-viewer-userscript.user.js` | The script. Edit this. |
+| `ig-story-viewer.user.js` | The script. Edit this. |
 | `README.md` | User-facing docs. |
-| `okf/` | Generated scoped bundle. |
 
 ## 📌 Known fragility
 
@@ -63,34 +63,10 @@ Use a known-active public story. `document.querySelector('#igsv-overlay').classL
 - `media/seen` payload shape is undocumented and may change; failures are logged as harmless.
 - Instagram's story route is `/stories/<username>/<pk>/`; the username capture must not include the pk.
 
-<!-- okf-requirement -->
-## 📚 Documentation lives in ONE place (mandatory)
+## Why this file remains
 
-All documentation for every repository in this workspace is **single-sourced** in the
-umbrella repository:
+These rules preserve this script's platform-specific behavior and compatibility boundaries; the collection guide does not define them.
 
-```
-c:\ws\docs\okf├── bundle.md            collection overview
-├── index.md             catalogue of every concept and script note
-├── concepts/            shared knowledge (architecture, testing, metadata, …)
-└── scripts/             one note per userscript repository
-```
+## Local syntax check
 
-### Rules
-
-1. **Never create an `okf/` folder in this repository.** It is not duplicated here, by
-   design. There was once a copy in every repo: 278 files describing 42 unique documents,
-   with `concepts/architecture.md` physically present 32 times. Every edit had to be
-   propagated to 30 repositories and drift was unavoidable.
-2. **Never hand-edit a copy.** There are no copies. Edit the canonical file under
-   `c:\ws\docs\okf\`.
-3. **This repository's note is** `c:\ws\docs\okf\scripts\<repo-name>.md`. If it does not
-   exist, add it before adding the script.
-4. **Link, do not paste.** In `README.md`, link to the canonical note with a relative path
-   from the workspace, e.g. `[documentation](../../../../../docs/okf/scripts/<repo-name>.md)`.
-5. **Verify** with `node c:\ws\scripts\check-okf.mjs` — it exits `0` only when nothing is
-   duplicated and every repository is linked and documented.
-6. When adding a new script: create the repo, add `docs/okf/scripts/<repo-name>.md`, add it
-   to the tables in `docs/okf/bundle.md` and `docs/okf/index.md`, then run the checker.
-
-Full detail: `c:\ws\docs\okf\concepts\okf-requirement.md`.
+Run `node --check ig-story-viewer.user.js` from this repository. This checks syntax, not installed or live-site behavior.
